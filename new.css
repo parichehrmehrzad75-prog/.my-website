@@ -264,11 +264,8 @@ border: rgb(41, 20, 80) solid 3px;
 
 #jumpup{
     width: 5%;
-height: 6%;
-    background-color: rgba(52, 88, 88, 0.5);
-    border: #333;
-text-align: center;
-    border-radius: 50px;
+height: 6%;
+text-align: center;
     position: fixed;
     top:80px;
     right: 60px;
