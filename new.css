@@ -309,6 +309,7 @@ max-width: 100%;
 #about{
 width: 40%;
 right: 20px;
+background-color: rgb(48, 74, 112);
 position: relative;
 margin-top: 14px;
 font-size: medium;
