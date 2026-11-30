@@ -18,27 +18,15 @@ searchBtn.addEventListener("click", function() {
 });
 
 
-// انتخاب دکمه همبرگری
-const menuBtn = document.querySelector("#menuBtn");
-
-// انتخاب منوی کناری
+ const menuBtn = document.querySelector("#menuBtn");
 const sideMenu = document.querySelector("#sideMenu");
-
-// انتخاب دکمه بستن
 const closeBtn = document.querySelector("#closeBtn");
 
-
-// باز شدن منو
 menuBtn.addEventListener("click", function() {
-
+    sideMenu.style.display = "block";
     sideMenu.style.transform = "translateX(0)";
-
 });
 
-
-// بسته شدن منو
 closeBtn.addEventListener("click", function() {
-
-    sideMenu.style.transform = "translateX(100%)";
-
+    sideMenu.style.display = "none";
 });
