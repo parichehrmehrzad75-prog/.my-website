@@ -17,19 +17,30 @@ position: relative;
 top:10px;
 }
 
-#l2 {
-display: block;
+#sideMenu {
     position: fixed;
     top: 0;
     right: 0;
-    width: 40%;
-    height: 100px;
+    width: min(320px, 85vw);
+    height: 100vh;
+    padding: 20px;
+    box-sizing: border-box;
+    background: white;
+    z-index: 9999;
     transform: translateX(100%);
     transition: transform 0.3s ease;
-    z-index: 9999;
 }
 
-#l2 ul {
+#sideMenu.open {
+    transform: translateX(0);
+}
+
+#l2 {
+    width: auto;
+    height: auto;
+}
+
+#l2 ul {
     padding: 1%;
 }
 
