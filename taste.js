@@ -11,7 +11,7 @@ searchBtn.addEventListener("click", function() {
     let searchValue = searchInput.value.trim();
 
     if (searchValue === "") {
-        result.innerHTML = "Please enter a flight number!";
+        result.innerHTML = "لطفا شماره پرواز را وارد کنید";
     } 
     else {
         result.innerHTML = "Searching for: " + searchValue;
