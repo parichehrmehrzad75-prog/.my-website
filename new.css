@@ -168,6 +168,7 @@ background-color: aqua;
 }
 
 #about{
+display: none;
     background-color: rgb(20, 35, 60);
     border: blue;
     border-radius: 20px;
