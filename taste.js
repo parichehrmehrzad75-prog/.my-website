@@ -14,7 +14,7 @@ searchBtn.addEventListener("click", function() {
         result.innerHTML = "لطفا شماره پرواز را وارد کنید";
     } 
     else {
-        result.innerHTML = "Searching for: " + searchValue;
+        result.innerHTML = "جستجو ناموفق " + searchValue;
     }
 
 });
