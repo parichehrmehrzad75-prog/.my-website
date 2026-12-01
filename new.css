@@ -169,11 +169,11 @@ background-color: aqua;
 
 #about{
 display: none;
-    background-color: rgb(20, 35, 60);
+    background-color: rgb(20, 35, 60, 0.5);
     border: blue;
     border-radius: 20px;
     position: fixed;
-    top: 90px;
+    top: 70px;
    left: 0;
     padding: 2%;
     width: 10%;
