@@ -29,10 +29,6 @@ aboutLink.addEventListener("click", function(event) {
     about.style.display = "block";
 });
 
-//بسته شدن درباره .../
-document.body.addEventListener("click", function() {
-    about.style.display = "none";
-});
 
 //منو همبرگری//
 
