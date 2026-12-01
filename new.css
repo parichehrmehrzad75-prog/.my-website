@@ -76,6 +76,9 @@ top: 10px;
     border-radius: 8px;
     cursor: pointer;
 }
+#result{
+width:auto;
+}
 .maintext:hover{
 transform: scale(1.1);
 transition: all 1s;
