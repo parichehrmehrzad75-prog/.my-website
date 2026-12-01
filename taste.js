@@ -1,3 +1,5 @@
+//جستجو//
+
 const searchInput = document.querySelector("#searchInput");
 
 const searchBtn = document.querySelector("#searchBtn");
@@ -17,6 +19,18 @@ searchBtn.addEventListener("click", function() {
 
 });
 
+// درباره فرودگاه ما //
+
+const aboutLink = document.querySelector("#aboutLink");
+const about = document.querySelector("#about");
+
+aboutLink.addEventListener("click", function(event) {
+    event.preventDefault(); // جلوگیری از پرش خودکار لینک به بخش مخفی
+    about.style.display = "block";
+});
+
+
+//منو همبرگری//
 
  const menuBtn = document.querySelector("#menuBtn");
 const sideMenu = document.querySelector("#sideMenu");
