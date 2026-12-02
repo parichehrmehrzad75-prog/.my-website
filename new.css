@@ -117,6 +117,7 @@ z-index: -1;
 
 #maintext1{
     position: relative;
+    border-radius: 20px;
     left: 0cm;
     height: 20%;
 }
