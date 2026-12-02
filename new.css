@@ -144,7 +144,7 @@ z-index: -1;
     color:#ff0000;
 }
 
-div::first line{
+div::first-line{
     font-size: larger;
 }
 
@@ -277,6 +277,10 @@ text-align: center;
     right: 60px;
     font-size: xxx-large;
 
+}
+
+.maintext{
+border-radius: 20px;
 }
 
 
