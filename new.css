@@ -270,14 +270,14 @@ border: rgb(41, 20, 80) solid 3px;
 }
 
 #jumpup{
-    width: 15px;
-height: 15px;
+    width: 30px;
+height: 30px;
 overflow-y: hidden;
 text-align: center;
     position: fixed;
     top:80px;
     right: 60px;
-    font-size: xx-large;
+    font-size: xxx-large;
 
 }
 
