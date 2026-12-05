@@ -91,12 +91,12 @@ transform: scale(1.1);
 transition: all 1s;
 }
 
-#Footer:hover{
-transform: scale(1.1);
+/*
+#Footer:hover{
 transform: all 1s;
 background-color:#999;
 }
-
+*/
 
 @keyframes example1{
     from {background-color: #353474};
@@ -367,7 +367,7 @@ text-align: center;
   width: 100%;
   box-sizing: border-box;
 }
-    .Footer{
+.Footer{
         margin-bottom: 0;
 width:100%;
 height:20px;
