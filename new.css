@@ -35,6 +35,11 @@ overflow-y: auto;
 #sideMenu.open {
     transform: translateX(0);
 }
+#menuBtn{
+position: fixed;
+top: 200px;
+font-size: large;
+}
 
 #l2 {
     width: auto;
