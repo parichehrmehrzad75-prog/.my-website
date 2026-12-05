@@ -351,10 +351,12 @@ position: static;
 top: 5px;
 }
 #searchBox {
-  width: 90%;
-  max-width: 90%;
+  width: 80%;
+  max-width: 80%;
+top: 30px;
   box-sizing: border-box;
   display: flex;
+gap: 5px;
   flex-direction: column;
 }
 #searchInput,
