@@ -61,7 +61,7 @@ top: 10px;
 #searchInput {
 box-sizing: border-box;
   padding: 12px;
-  width: min(280px, 100%);
+  width: min(400px, 100%);
   border-radius: 8px;
   border: 1px solid #164d63;
   outline: none;
@@ -345,8 +345,11 @@ font-size: large;
 position: static;
 top: 5px;
 }
-#searchBox{
-width: 80%;
+#searchInput,
+#searchBtn,
+#result {
+  width: 100%;
+  box-sizing: border-box;
 }
     .Footer{
         margin-bottom: 0;
