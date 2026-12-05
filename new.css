@@ -350,6 +350,13 @@ font-size: large;
 position: static;
 top: 5px;
 }
+#searchBox {
+  width: 90%;
+  max-width: 90%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
 #searchInput,
 #searchBtn,
 #result {
